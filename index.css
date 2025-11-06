@@ -1,0 +1,396 @@
+:root {
+    --bg: #0a0515;                 
+    --card: #1a0f2e;               
+    --line: #FFD700;               
+    --txt: #f0e6ff;                
+    --muted: #a78bfa;              
+    --neon: #00BFFF;               
+    --prim: #FFD700;               
+    --prim-2: #8A2BE2;             
+    --r: 14px;
+    --sh: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+html, body {
+    height: 100%;
+}
+
+#corpo {
+    margin: 0;
+    color: var(--txt);
+    font-family: ui-sans-serif, system-ui, Arial, "IBM Plex Mono", monospace;
+    background: 
+     radial-gradient(900px 380px at 20% 0%,
+                    rgba(138, 43, 226, 0.25), transparent),  /* Roxo Magi */
+    radial-gradient(700px 320px at 80% 20%,
+                    rgba(0, 191, 255, 0.2), transparent),    /* Azul Magi */
+    var(--bg);
+    line-height: 1.6;
+}
+
+.texto-neon{
+    color: var(--neon);
+    text-shadow: 0 0 8px var(--prim), 0 0 22px var(--prim);
+}
+
+.link{
+    color: var(--neon);
+    text-decoration: underline;
+}
+
+.topo {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    /* Alteração principal no background */
+    background: linear-gradient(135deg, 
+        rgba(25, 25, 112, 0.8) 0%,    /* Azul royal */
+        rgba(139, 0, 139, 0.7) 50%,   /* Magenta escuro */
+        rgba(178, 34, 34, 0.6) 100%   /* Vermelho queimado */
+    );
+    border-bottom: 2px solid #FFD700; /* Dourado temático */
+    backdrop-filter: blur(12px); /* Aumentei o blur */
+}
+
+.logo-area{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.logo{
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.marca{
+    font-weight: 800;
+    letter-spacing: .4px;
+}
+
+.menu{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+.menu-link {
+    color: #FFF8DC; /* Branco antigo para melhor contraste */
+    text-decoration: none;
+    /* Gradiente inspirado nas Dungeons e no Rukh */
+    background: linear-gradient(90deg, 
+        #FFD700 0%,    /* Dourado - tesouros */
+        #00BFFF 50%,   /* Azul profundo - magia */
+        #8A2BE2 100%   /* Roxo - mistério */
+    );
+    padding: 8px 16px;
+    border-radius: 20px; /* Bordas um pouco mais arredondadas */
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.4); /* Sombras douradas */
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+.menu-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 25px rgba(255, 215, 0, 0.6);
+    background: linear-gradient(90deg, 
+        #FFEC8B 0%,    /* Dourado mais claro */
+        #87CEFA 50%,   /* Azul mais claro */
+        #9370DB 100%   /* Roxo mais claro */
+    );
+}
+.menu-btn {
+    /* Botão especial para o call-to-action */
+    background: linear-gradient(90deg, #DC143C, #FF8C00) !important;
+    color: white !important;
+    font-weight: bold;
+    box-shadow: 0 4px 20px rgba(220, 20, 60, 0.5) !important;
+}
+
+.menu-btn:hover{
+    background: var(--txt);
+}
+.conteudo{
+    display: grid;
+    gap: 48px;
+    padding: 32px 20px 64px;
+}
+.secao{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.secao-header{
+    margin-bottom: 14px;
+}
+.titulo{
+    margin: 0 0 4px;
+}
+.descricao{
+    margin: 0;
+    color: var(--muted);
+}
+.secao-hero {
+    padding-top: 20px;
+}
+.hero-caixa {
+    display: grid;
+    gap: 18px;
+    padding: 24px;
+    border-radius: var(--r);
+     background: linear-gradient(180deg, 
+        rgba(138, 43, 226, 0.25),    /* Roxo Magi */
+        transparent
+    );
+    border: 1px solid rgba(255, 215, 0, 0.3);  /* Dourado */
+    box-shadow: var(--sh);
+}
+.titulo-hero{
+    margin: 0;
+    font-size: 32px;
+}
+.subtitulo-hero {
+    margin: 0;
+    color: var(--muted);
+}
+.hero-aside {
+    border-top: 1px dashed var(--line);
+    padding-top: 8px;
+}
+.form-linha{
+    display: grid;
+    gap: 12px;
+    grid-template-columns: 1fr 1fr auto;
+    align-items: end;
+    max-width: 720px;
+}
+.form-label, 
+.form-label-inline{
+    font-size: 18px;
+    color: var(--muted);
+}
+.form-label-inline{
+    margin-left: 8px;
+}
+#nome{
+    width:84% ;
+}
+.form-input,
+.form-select,
+.form-textarea{
+    width: 100%;
+    padding: 12px 14px;
+    border-radius:  10px;
+    background: black;
+    color: var(--txt);
+}
+#mensagem{
+    width: 92%;
+}
+#nome {
+    width: 91%;
+}
+.form-grupo{
+    border: 1px dashed var(--line);
+    border-radius:  10px;
+    padding: 10px;
+}
+
+.form-legend{
+    color: var(--muted);
+    font-weight: 700;
+}
+.form-campo-linha{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.form-campo{
+    display: grid;
+    gap: 6px;
+}
+.btn-secundario {
+    border: 0;
+    padding: 12px 18px;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+}
+.btn-secundario {
+    background: linear-gradient(90deg, #FFFF00, #FFEA00); /* Amarelo vibrante */
+    color: #000000 !important;
+    border: 0;
+    padding: 12px 18px;
+    border-radius: 999px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 0 15px #FFFF00, 
+                0 0 30px rgba(255, 255, 0, 0.6);
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    transition: all 1.0s ease;
+}
+
+.btn-secundario:hover {
+    background: linear-gradient(90deg, #FFEA00, #FFF700);
+    box-shadow: 0 0 20px #FFFF00, 
+                0 0 40px rgba(255, 255, 0, 0.8);
+    transform: translateX(5px)
+}
+
+.grid-3{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+.lista {
+    list-style: "+";
+    padding-left: 20px;
+    color: var(--muted);
+}
+.card {
+    background: var(--card);
+    border: 3px solid var(--line);
+    border-radius: var(--r);
+    padding: 18px;
+    display: grid;
+    gap: 8px;
+    box-shadow: var(--sh);
+}
+.card-titulo {
+    margin: 0;
+    font-size: 12;
+}
+.card-texto {
+    margin: 0;
+    color: var(--muted);
+}
+.card-acao {
+    font-weight: 800;
+    text-decoration: none;
+    color: #fff;
+    background: linear-gradient(90deg, var(--prim), var(--neon));
+    padding: 10px 12px;
+    border-radius: 10px;
+}
+.fig{
+    margin: 0;
+    background: 1px solid var(--line);
+    border-radius:var(--r);
+    overflow: hidden;
+}
+
+.fig-img{
+      width: 400px;
+      height: 600px;
+      object-fit: cover;
+      display: block;
+     }
+.fig-img1 {
+    width: 100%;
+    height: 200px; /* Altura diferente da primeira seção */
+    object-fit: cover;
+    display: block;
+}
+     .fig-cap{
+      width: 100%;
+      height: 100;
+      text-align: center;
+      padding: 1px;
+      color: var(--muted);
+     }
+
+     .midia-caixa {
+      display: grid;
+      gap: 12px;
+     }
+
+     video{
+      width: 100%;
+      max-width: 900px;
+      border-radius: var(--r);
+      border: 1px solid var(--line);
+      background: #000;
+     }
+
+.detalhes {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    padding: 10px 12px;
+}
+.detalhes-sumario {
+    cursor: pointer;
+    font-weight: 700;
+}
+.detalhes-texto {
+    margin: 6px 0 0;
+    color: var(--muted);
+}
+.tabela-wrap {
+    overflow: auto;
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+}
+.tabela {
+    width: 100%;
+    border-collapse: collapse;
+    background: #0b1022;
+}
+.tabela-cap {
+    padding: 12px;
+    text-align: left;
+    color: var(--muted);
+}
+.tabela-head {
+    background: #0f1631;
+}
+.tabela-th,
+.tabela-td {
+    padding: 12px;
+    border-top: 1px solid var(--line);
+    text-align: left;
+}
+.tabela-linha:hover {
+    background: rgba(123,58,237,.07);
+}
+.faq-lista {
+    display: grid;
+    gap: 10px;
+}
+.faq-item{
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--r);
+    padding: 10px 12px;
+}
+.faq-item-sumario{
+    cursor: pointer;
+    font-weight: 700;
+}
+.faq-item-texto{
+    margin: 6px 0 0;
+    color: var(--muted);
+}
+.rodape{
+    display: flex;
+    gap: 16px;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    border-top: 1px solid rgba(255, 255, 255, .08);
+    background: rgba(10,14,30,.6);
+}
+.rodape-copy{
+    color: var(--muted);
+}
+.rodape-ano{
+    font-variant-numeric: tabular-nums;
+}
+.rodape-endereco a {
+    color: var(--neon);
+}
